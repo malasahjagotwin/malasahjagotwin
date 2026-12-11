@@ -3,11 +3,24 @@
   <img src="./assets/banner-light.svg" alt="Isal Nevada — backend and network developer" width="100%">
 </picture>
 
-### Isal Nevada — backend & network developer
+# Isal Nevada — backend & network developer
 
-I build backend services and network tooling that run unattended on Linux and Proxmox hosts: single-binary Go tools, Rust security tooling, TypeScript orchestrators, and SSH reverse tunnels that survive NAT and link drops. Most production repos are private; the public ones below are the parts I can show.
+Go, Rust, TypeScript, and Node.js. Linux, SSH tunnels, and Proxmox — mostly single-binary tools and services that keep running without me watching them. Most repos are private.
 
-**Live now:** [stresser.cv](https://stresser.cv) — IP stresser web app (Next.js, L4/L7 load testing) · **Portfolio:** [github.com/malasahjagotwin/portfolio](https://github.com/malasahjagotwin/portfolio) (Next.js 16, bilingual ID/EN; the old `proxi.cc.cd` domain is offline — see [MISSIONS.md](./MISSIONS.md) domain note)
+### <img src=".github/assets/icons/zap.svg" width="18" alt=""> Currently building
+
+**[stresser.cv](https://stresser.cv)** — L4/L7 load-testing platform: attack methods, a REST API, and live RPS on the dashboard.
+
+### <img src=".github/assets/icons/star.svg" width="18" alt=""> Selected work
+
+- <img src=".github/assets/icons/shield.svg" width="16" alt=""> **[zhongkui](https://github.com/malasahjagotwin/zhongkui)** — Rust. LLM-assisted source-code security auditor: offline deterministic rules plus optional LLM triage.
+- <img src=".github/assets/icons/gear.svg" width="16" alt=""> **[rapidreset-api](https://github.com/malasahjagotwin/rapidreset-api)** — Node.js. HTTP/2 rapid-reset orchestration broker with remote workers.
+- <img src=".github/assets/icons/link.svg" width="16" alt=""> **[proxmox-reverse-ssh](https://github.com/malasahjagotwin/proxmox-reverse-ssh)** — Shell/systemd. SSH reverse tunnels exposing Proxmox CTs and VMs behind NAT through a public VPS, with auto-reconnect.
+- <img src=".github/assets/icons/link.svg" width="16" alt=""> **[rtunnel](https://github.com/malasahjagotwin/rtunnel)** — Go. Single-port reverse TCP tunnel: agent on a public host, client dials out from behind NAT.
+- <img src=".github/assets/icons/globe.svg" width="16" alt=""> **[portfolio](https://github.com/malasahjagotwin/portfolio)** — TypeScript / Next.js 16. Bilingual (ID/EN) personal site on the App Router with Cache Components and Partial Prerendering, checked against WCAG AA.
+- <img src=".github/assets/icons/terminal.svg" width="16" alt=""> **[agent](https://github.com/malasahjagotwin/agent)** — Shell. Single-binary client installer: curl-pipe-bash bootstrap with per-arch downloads.
+
+### <img src=".github/assets/icons/layers.svg" width="18" alt=""> Stack
 
 <p>
   <a href="https://go.dev"><img alt="Go" src="https://img.shields.io/badge/Go-334155?style=flat-square&logo=go&logoColor=38BDF8"></a>
@@ -21,52 +34,39 @@ I build backend services and network tooling that run unattended on Linux and Pr
   <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/Actions-334155?style=flat-square&logo=githubactions&logoColor=38BDF8"></a>
 </p>
 
-### Selected work
+### <img src=".github/assets/icons/compass.svg" width="18" alt=""> How I work
 
-| Repo | What it does |
-|---|---|
-| **[portfolio](https://github.com/malasahjagotwin/portfolio)** | Bilingual (ID/EN) personal site on Next.js 16 App Router — Cache Components, Partial Prerendering, WCAG AA contrast targets. Docker + Caddy deploy. |
-| **[proxmox-reverse-ssh](https://github.com/malasahjagotwin/proxmox-reverse-ssh)** | Exposes Proxmox CTs/VMs behind NAT through a public VPS via SSH reverse tunnels. Systemd units, auto-reconnect watchdog, [sshd hardening config](https://github.com/malasahjagotwin/proxmox-reverse-ssh/blob/main/docs/sshd-hardening.conf) (password auth off, root restricted). |
-| **[rapidreset-api](https://github.com/malasahjagotwin/rapidreset-api)** | Zero-dependency Node.js broker + remote-worker runtime for HTTP/2 rapid-reset jobs: argv job protocol, capacity-aware dispatch, per-job watchdogs, cancel handling. |
-| **[zhongkui](https://github.com/malasahjagotwin/zhongkui)** | LLM-assisted source-code security auditor (Rust): offline deterministic rules plus optional LLM triage. Dual MIT/Apache-2.0. |
-| **[rtunnel](https://github.com/malasahjagotwin/rtunnel)** | Single-port reverse TCP tunnel in Go: agent on a public host, client dials out from behind NAT. Release workflow ships per-arch binaries. |
-| **[sawitls](https://github.com/malasahjagotwin/sawitls)** / **[sawithttp](https://github.com/malasahjagotwin/sawithttp)** | Go TLS/HTTP stacks with browser-like ClientHello fingerprints (JA3), header-order and pseudo-header control. |
-| **[agent](https://github.com/malasahjagotwin/agent)** | Single-binary client installer: curl-pipe-bash bootstrap, per-arch downloads, `--addr` override. |
-| **[tokenharbor](https://github.com/malasahjagotwin/tokenharbor)** | Playwright automation that provisions Token Harbor accounts and mints API keys (credentials now live only in the private backup). |
+- <img src=".github/assets/icons/check.svg" width="16" alt=""> **Small deploys, signed commits.** SSH-signed commits, CI on every public repo, systemd/Docker units that restart themselves.
+- <img src=".github/assets/icons/activity.svg" width="16" alt=""> **Measure, then ship.** Benchmarks and repro scripts before claims; `TODO` stubs only where a blocker is named.
+- <img src=".github/assets/icons/lock.svg" width="16" alt=""> **Least privilege by default.** Password auth off, loopback-only bindings, secrets in a private repo — never in a public tree (cleaned up 2026-12-11, see below).
+- <img src=".github/assets/icons/book.svg" width="16" alt=""> **Notes in the open.** Short write-ups in [til](https://github.com/malasahjagotwin/til) when a debugging session taught something reusable.
 
-Private production systems (load-testing platform, AI gateway, bots, game servers) stay private by design.
-
-### How I work
-
-- **Small deploys, signed commits.** SSH-signed commits, CI on every public repo, systemd/Docker units that restart themselves.
-- **Measure, then ship.** Benchmarks and repro scripts before claims; `TODO` stubs only where a blocker is named.
-- **Least privilege by default.** Password auth off, loopback-only bindings, secrets in a private repo — never in a public tree (cleaned up 2026-12-11, see below).
-- **Notes in the open.** Short write-ups in [til](https://github.com/malasahjagotwin/til) when a debugging session taught something reusable.
-
-### By the numbers
+### <img src=".github/assets/icons/chart.svg" width="18" alt=""> By the numbers
 
 <p>
-  <img alt="Public repos" src="https://img.shields.io/badge/public_repos-13-334155?style=flat-square">
-  <img alt="Commits indexed" src="https://img.shields.io/badge/commits-417-334155?style=flat-square">
-  <img alt="Pull requests authored" src="https://img.shields.io/badge/PRs_authored-29-334155?style=flat-square">
+  <img src=".github/assets/icons/folder.svg" width="16" alt=""> <img alt="Public repos" src="https://img.shields.io/badge/public_repos-13-334155?style=flat-square">
+  <img src=".github/assets/icons/commit.svg" width="16" alt=""> <img alt="Commits indexed" src="https://img.shields.io/badge/commits-417-334155?style=flat-square">
+  <img src=".github/assets/icons/pr.svg" width="16" alt=""> <img alt="Pull requests authored" src="https://img.shields.io/badge/PRs_authored-29-334155?style=flat-square">
   <img alt="PRs merged" src="https://img.shields.io/badge/PRs_merged-22-334155?style=flat-square">
 </p>
 
 Achievements earned: **Pull Shark ×2 · Quickdraw · YOLO**. The next targets and the concrete steps to earn them are in [MISSIONS.md](./MISSIONS.md).
 
-### Profile cleanup — 2026-12-11
+### <img src=".github/assets/icons/shield.svg" width="18" alt=""> Profile cleanup — 2026-12-11
 
 - Credentials found in three public repos were moved to the private backup [`malasahjagotwin-private-backup`](https://github.com/malasahjagotwin/malasahjagotwin-private-backup) and redacted in place: `tokenharbor` (account passwords + live API keys), `agent` (control address), `tzy` (hardcoded RDP password → `secrets.RDP_PASSWORD`). **Those keys must be rotated** — anything that ever sat in a public tree is compromised.
 - `proxi.cc.cd` no longer resolves (NXDOMAIN). The portfolio homepage and profile blog link were removed/repointed to [stresser.cv](https://stresser.cv); restore the portfolio domain or redeploy before relinking.
 - Weak/empty repo descriptions were rewritten as one concrete sentence each; topics added where missing.
 
-### Elsewhere
+### <img src=".github/assets/icons/external.svg" width="18" alt=""> Elsewhere
 
-[Telegram](https://t.me/tanpoint) — @tanpoint
+<img src=".github/assets/icons/zap.svg" width="16" alt=""> [stresser.cv](https://stresser.cv) — product
 <br>
-[Discord — Inference Hub](https://discord.gg/wQzgDVpAg5) — shared API access and inference
+<img src=".github/assets/icons/send.svg" width="16" alt=""> [Telegram](https://t.me/tanpoint) — @tanpoint
 <br>
-[stresser.cv](https://stresser.cv) — live load-testing platform (private codebase)
+<img src=".github/assets/icons/chat.svg" width="16" alt=""> [Discord — Inference Hub](https://discord.gg/wQzgDVpAg5)
+<br>
+<img src=".github/assets/icons/external.svg" width="16" alt=""> [github.com/malasahjagotwin](https://github.com/malasahjagotwin) — all public repos
 
 ---
 
