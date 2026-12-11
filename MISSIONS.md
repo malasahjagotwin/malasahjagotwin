@@ -7,7 +7,7 @@ How GitHub tiers work (for Pull Shark / Star Struck): bronze = first tier, then 
 ## Tier 0 — this week (push the profile cleanup as PRs) → Quickdraw re-earn + Pair Extraordinaire start
 
 1. Open **3 PRs** from feature branches in your own public repos and merge them the same day you open each one (within 5 minutes of opening = Quickdraw conditions; keep the PR tiny: one file, one purpose):
-   - PR-A `malasahjagotwin/til`: add one dated note from a real debug session.
+   - PR-A `malasahjagotwin/today-i-learned`: add one dated note from a real debug session.
    - PR-B `malasahjagotwin/portfolio`: fix any one lint/type issue found by `npm run typecheck`, or update the README deploy section with the offline-domain note.
    - PR-C `malasahjagotwin/proxmox-reverse-ssh`: bump a doc line (port reference) with a verified value.
 2. **Pair Extraordinaire** needs co-authored merged commits across multiple repos. Add `Co-authored-by:` trailers on at least one merged commit in 3 different repos (a second human/agent account or a collaborator). Solo trailers to yourself do not count — GitHub requires a distinct co-author identity on the commit.

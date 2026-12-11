@@ -18,7 +18,9 @@ Go, Rust, TypeScript, and Node.js. Linux, SSH tunnels, and Proxmox — mostly si
 - <img src=".github/assets/icons/link.svg" width="16" alt=""> **[proxmox-reverse-ssh](https://github.com/malasahjagotwin/proxmox-reverse-ssh)** — Shell/systemd. SSH reverse tunnels exposing Proxmox CTs and VMs behind NAT through a public VPS, with auto-reconnect.
 - <img src=".github/assets/icons/link.svg" width="16" alt=""> **[rtunnel](https://github.com/malasahjagotwin/rtunnel)** — Go. Single-port reverse TCP tunnel: agent on a public host, client dials out from behind NAT.
 - <img src=".github/assets/icons/globe.svg" width="16" alt=""> **[portfolio](https://github.com/malasahjagotwin/portfolio)** — TypeScript / Next.js 16. Bilingual (ID/EN) personal site on the App Router with Cache Components and Partial Prerendering, checked against WCAG AA.
-- <img src=".github/assets/icons/terminal.svg" width="16" alt=""> **[agent](https://github.com/malasahjagotwin/agent)** — Shell. Single-binary client installer: curl-pipe-bash bootstrap with per-arch downloads.
+- <img src=".github/assets/icons/terminal.svg" width="16" alt=""> **[agent-installer](https://github.com/malasahjagotwin/agent-installer)** — Shell. Single-binary client installer: curl-pipe-bash bootstrap with per-arch downloads.
+- <img src=".github/assets/icons/lock.svg" width="16" alt=""> **[sawit-tls](https://github.com/malasahjagotwin/sawit-tls)** / **[sawit-http](https://github.com/malasahjagotwin/sawit-http)** — Go TLS/HTTP stacks with browser-like ClientHello fingerprints (JA3), header-order and pseudo-header control.
+- <img src=".github/assets/icons/key.svg" width="16" alt=""> **[tokenharbor](https://github.com/malasahjagotwin/tokenharbor)** — Playwright automation that provisions Token Harbor accounts and mints API keys (credentials now live only in the private backup).
 
 ### <img src=".github/assets/icons/layers.svg" width="18" alt=""> Stack
 
@@ -34,12 +36,22 @@ Go, Rust, TypeScript, and Node.js. Linux, SSH tunnels, and Proxmox — mostly si
   <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/Actions-334155?style=flat-square&logo=githubactions&logoColor=38BDF8"></a>
 </p>
 
+<p>
+  <a href="https://nextjs.org"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=38BDF8"></a>
+  <a href="https://react.dev"><img alt="React" src="https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=38BDF8"></a>
+  <a href="https://tailwindcss.com"><img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-334155?style=flat-square&logo=tailwindcss&logoColor=38BDF8"></a>
+  <a href="https://www.gnu.org/software/bash/"><img alt="Bash" src="https://img.shields.io/badge/Bash-334155?style=flat-square&logo=gnubash&logoColor=38BDF8"></a>
+  <a href="https://www.openssh.com"><img alt="OpenSSH" src="https://img.shields.io/badge/OpenSSH-334155?style=flat-square&logo=openssh&logoColor=38BDF8"></a>
+  <a href="https://playwright.dev"><img alt="Playwright" src="https://img.shields.io/badge/Playwright-334155?style=flat-square&logo=playwright&logoColor=38BDF8"></a>
+  <a href="https://www.freedesktop.org/wiki/Software/systemd/"><img alt="systemd" src="https://img.shields.io/badge/systemd-334155?style=flat-square&logo=systemd&logoColor=38BDF8"></a>
+</p>
+
 ### <img src=".github/assets/icons/compass.svg" width="18" alt=""> How I work
 
 - <img src=".github/assets/icons/check.svg" width="16" alt=""> **Small deploys, signed commits.** SSH-signed commits, CI on every public repo, systemd/Docker units that restart themselves.
 - <img src=".github/assets/icons/activity.svg" width="16" alt=""> **Measure, then ship.** Benchmarks and repro scripts before claims; `TODO` stubs only where a blocker is named.
 - <img src=".github/assets/icons/lock.svg" width="16" alt=""> **Least privilege by default.** Password auth off, loopback-only bindings, secrets in a private repo — never in a public tree (cleaned up 2026-12-11, see below).
-- <img src=".github/assets/icons/book.svg" width="16" alt=""> **Notes in the open.** Short write-ups in [til](https://github.com/malasahjagotwin/til) when a debugging session taught something reusable.
+- <img src=".github/assets/icons/book.svg" width="16" alt=""> **Notes in the open.** Short write-ups in [today-i-learned](https://github.com/malasahjagotwin/today-i-learned) when a debugging session taught something reusable.
 
 ### <img src=".github/assets/icons/chart.svg" width="18" alt=""> By the numbers
 
